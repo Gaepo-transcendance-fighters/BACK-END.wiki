@@ -1,0 +1,15 @@
+"node version" : "v20.0.0"
+"PostegreSQL" : "15.3",
+"@nestjs/common": "^9.0.0",
+"@nestjs/config": "^3.0.0",
+"@nestjs/core": "^9.0.0",
+"@nestjs/mapped-types": "*",
+"@nestjs/platform-express": "^9.0.0",
+"@nestjs/typeorm": "^10.0.0",
+"class-transformer": "^0.5.1",
+"class-validator": "^0.14.0",
+"config": "^3.3.9",
+"pg": "^8.11.1",
+"reflect-metadata": "^0.1.13",
+"rxjs": "^7.2.0",
+"typeorm": "^0.3.17"
